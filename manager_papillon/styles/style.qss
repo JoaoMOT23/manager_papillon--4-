@@ -1,0 +1,247 @@
+QWidget {
+    background-color: #1e1e1e;
+    color: #f2f2f2;
+    font-family: Segoe UI;
+    font-size: 14px;
+}
+
+QFrame {
+    background-color: #252525;
+    border: 1px solid #3a3a3a;
+    border-radius: 8px;
+}
+
+QLabel {
+    color: #f2f2f2;
+    border: none;
+    background: transparent;
+}
+
+QLineEdit,
+QTextEdit,
+QComboBox {
+    background-color: #2d2d2d;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+QLineEdit:focus,
+QTextEdit:focus,
+QComboBox:focus {
+    border: 2px solid #b88a56;
+}
+
+QPushButton {
+    background-color: #5ea06c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-weight: bold;
+    min-height: 34px;
+}
+
+QPushButton:hover {
+    background-color: #4d8759;
+}
+
+QTableWidget {
+    background-color: #252525;
+    color: white;
+    gridline-color: #444;
+    border: 1px solid #444;
+    border-radius: 6px;
+}
+
+QTableWidget::item {
+    padding: 6px;
+}
+
+QHeaderView::section {
+    background-color: #333333;
+    color: white;
+    font-weight: bold;
+    padding: 6px;
+    border: none;
+}
+
+QCheckBox {
+    color: white;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #2b2b2b;
+    color: white;
+    selection-background-color: #b88a56;
+}
+
+QScrollBar:vertical {
+    background: #1f1f1f;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background: #555;
+    border-radius: 4px;
+}
+
+
+#topbar {
+    background-color: #b88a56;
+    border: none;
+    border-radius: 0px;
+}
+
+#botao_menu {
+    background-color: transparent;
+    color: #111;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 18px;
+}
+
+#botao_menu:hover {
+    background-color: #9c7348;
+    border-radius: 5px;
+}
+
+#titulo_dashboard {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+
+#titulo_pagina {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+#titulo_resumo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#label_total {
+    font-size: 24px;
+    font-weight: bold;
+    color: #63d471;
+}
+
+/* ── Botão Caixa (cor padrão do tema) ─────────────── */
+#botao_menu_caixa {
+    background-color: transparent;
+    color: #111;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+#botao_menu_caixa:hover {
+    background-color: #9c7348;
+    border-radius: 5px;
+}
+
+/* ── Label usuário topbar ─────────────────────────── */
+#label_usuario {
+    color: #111;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+    background: transparent;
+}
+
+/* ── Cards caixa ─────────────────────────────────── */
+#card_caixa {
+    background-color: #2a2a2a;
+    border: 1px solid #3d3d3d;
+    border-radius: 10px;
+}
+
+/* ── Botão nova transação ─────────────────────────── */
+#btn_nova_transacao {
+    background-color: #5ea06c;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 8px 18px;
+}
+
+#btn_nova_transacao:hover {
+    background-color: #4d8759;
+}
+
+/* ── Botão excluir linha ─────────────────────────── */
+#btn_excluir_linha {
+    background-color: #c0392b;
+    color: white;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 13px;
+    min-height: 26px;
+}
+
+#btn_excluir_linha:hover {
+    background-color: #a93226;
+}
+
+/* ── Abas do QTabWidget (Caixa) ─────────────────────── */
+QTabWidget::pane {
+    border: 1px solid #3a3a3a;
+    border-radius: 0 6px 6px 6px;
+    background-color: #252525;
+}
+
+QTabBar::tab {
+    background-color: #333;
+    color: #ccc;
+    padding: 8px 20px;
+    border: 1px solid #3a3a3a;
+    border-bottom: none;
+    border-radius: 6px 6px 0 0;
+    font-size: 13px;
+    font-weight: bold;
+    min-width: 160px;
+}
+
+QTabBar::tab:selected {
+    background-color: #b88a56;
+    color: #111;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #444;
+    color: #fff;
+}
+
+/* ── GroupBox ───────────────────────────────────────── */
+QGroupBox {
+    border: 1px solid #444;
+    border-radius: 6px;
+    margin-top: 10px;
+    padding-top: 8px;
+    color: #ccc;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    color: #b88a56;
+}
+
+/* ── RadioButton ────────────────────────────────────── */
+QRadioButton {
+    spacing: 6px;
+    color: #f2f2f2;
+}
+
+QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+}
